@@ -28,7 +28,10 @@ in {
 
         firefox.enable = false;
         mangohud.enable = false;
+        nixos-icons.enable = false;
       };
+
+      enableReleaseChecks = false;
     };
 
   home.pointerCursor.enable = lib.mkIf isDesktop true;
