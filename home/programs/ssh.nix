@@ -1,4 +1,4 @@
-_: {
+{lib, ...}: {
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
@@ -48,4 +48,16 @@ _: {
       };
     };
   };
+
+  home.activation.fixSshConfigPermissions = lib.hm.dag.entryAfter ["writeBoundary"] ''
+    run mkdir -p "$HOME/.ssh"
+    run chmod 700 "$HOME/.ssh"
+    if [ -L "$HOME/.ssh/config" ]; then
+      src="$(readlink -f "$HOME/.ssh/config")"
+      if [ -f "$src" ]; then
+        run rm -f "$HOME/.ssh/config"
+        run install -m 600 -D "$src" "$HOME/.ssh/config"
+      fi
+    fi
+  '';
 }
