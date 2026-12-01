@@ -105,10 +105,6 @@ in {
   };
 
   home = {
-    packages = with pkgs; [
-      winbox
-    ];
-
     file.".local/bin/brightness" = {
       text = brightnessScript;
       executable = true;
