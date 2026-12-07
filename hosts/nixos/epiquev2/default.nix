@@ -85,5 +85,14 @@ in {
         };
       };
     };
+
+    ollama = {
+      enable = true;
+      user = "ollama";
+      group = "ollama";
+      package = pkgs.ollama-rocm;
+      rocmOverrideGfx = "10.3.0";
+      modelsDir = "/media/spidy/ollama/models";
+    };
   };
 }
