@@ -72,17 +72,14 @@ in {
     lib.optionals (hw.gpu == "amd") (with pkgs; [
       amdgpu_top
       lact
-      nvtopPackages.amd
       radeontop
       rocmPackages.rocm-smi
       rocmPackages.rocminfo
     ])
     ++ lib.optionals (hw.gpu == "intel") (with pkgs; [
       intel-gpu-tools
-      nvtopPackages.intel
     ])
     ++ lib.optionals (hw.gpu == "msm") [
-      pkgs.nvtopPackages.msm
     ]
     ++ lib.optional hw.battery.enable pkgs.gnome-power-manager
     ++ lib.optional hw.logitech.enable pkgs.logitech-udev-rules;

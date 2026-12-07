@@ -78,6 +78,7 @@
     linux-firmware
     lm_sensors
     ntfs3g
+    nvtop
     smartmontools
   ];
 
