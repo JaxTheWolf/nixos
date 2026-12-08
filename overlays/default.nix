@@ -1,4 +1,5 @@
 {inputs}: let
+  ddcutil = import ./ddcutil.nix;
   nautilus = import ./nautilus.nix;
   zenpower = import ./zenpower.nix;
   cachyos-kernel = inputs.nix-cachyos-kernel.overlays.pinned;
@@ -13,6 +14,7 @@ in {
 
   default = inputs.nixpkgs.lib.composeManyExtensions [
     (onlyX86 cachyos-kernel)
+    ddcutil
     filefinder
     nautilus
     (onlyX86 zenpower)
