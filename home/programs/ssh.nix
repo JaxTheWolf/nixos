@@ -46,6 +46,16 @@
         User = "jax";
         HostName = "10.30.30.4";
       };
+
+      "asterisk" = {
+        User = "debian";
+        HostName = "asterisk.prestiz.local";
+      };
+
+      "hd" = {
+        User = "debian";
+        HostName = "hd.prestiz.local";
+      };
     };
   };
 
