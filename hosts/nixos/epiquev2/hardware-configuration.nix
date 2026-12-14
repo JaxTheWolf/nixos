@@ -13,7 +13,6 @@ _: {
 
     kernelParams = [
       "rd.udev.log_priority=3"
-      "video=HDMI-A-1:1504x1000@60"
     ];
   };
 

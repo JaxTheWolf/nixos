@@ -109,6 +109,11 @@ in {
       text = brightnessScript;
       executable = true;
     };
+    sessionVariables = {
+      PROTON_ENABLE_WAYLAND = 1;
+      XCURSOR_SIZE = lib.mkForce "";
+    };
+    pointerCursor.x11.enable = lib.mkForce false;
   };
 
   xdg.configFile = {

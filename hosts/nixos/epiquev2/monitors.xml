@@ -16,14 +16,14 @@
         <mode>
           <width>1920</width>
           <height>1080</height>
-          <rate>60.000</rate>
+          <rate>74.973</rate>
         </mode>
       </monitor>
     </logicalmonitor>
     <logicalmonitor>
       <x>1920</x>
-      <y>852</y>
-      <scale>1</scale>
+      <y>330</y>
+      <scale>2.6666667461395264</scale>
       <monitor>
         <monitorspec>
           <connector>HDMI-1</connector>
@@ -32,9 +32,9 @@
           <serial>N/A</serial>
         </monitorspec>
         <mode>
-          <width>1504</width>
-          <height>1000</height>
-          <rate>60.008</rate>
+          <width>3000</width>
+          <height>2000</height>
+          <rate>60.000</rate>
         </mode>
       </monitor>
     </logicalmonitor>
