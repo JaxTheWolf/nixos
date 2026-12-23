@@ -34,7 +34,6 @@ in {
     ]
     ++ lib.optionals (builtins.elem role ["desktop" "laptop"] && isx86) [
       binwalk
-      discord
       gimp
       mission-center
       prismlauncher
@@ -42,5 +41,6 @@ in {
       scrcpy
       vkbasalt
       wineWow64Packages.waylandFull
+      pkgs.winbox
     ];
 }
