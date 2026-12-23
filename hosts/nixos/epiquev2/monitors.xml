@@ -22,8 +22,8 @@
     </logicalmonitor>
     <logicalmonitor>
       <x>1920</x>
-      <y>330</y>
-      <scale>2.6666667461395264</scale>
+      <y>280</y>
+      <scale>2</scale>
       <monitor>
         <monitorspec>
           <connector>HDMI-1</connector>
